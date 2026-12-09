@@ -287,7 +287,9 @@ def gfs_run(old):
 
 # ---------------- ECMWF (dados abertos) ----------------
 EC_PARAMS = ["10u", "10v", "msl", "2t", "2d", "tp", "tcc", "10fg"]
-EC_BASES = ["https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com", "https://data.ecmwf.int/forecasts"]
+# O servidor oficial vem primeiro: desde 12/2026 o espelho da Amazon (S3) responde 503 "SlowDown" a quase todo GET
+# (o HEAD passa, por isso a rodada parecia disponível e depois os horários falhavam).
+EC_BASES = ["https://data.ecmwf.int/forecasts", "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com"]
 
 
 def ec_file(base, c, step):
@@ -328,21 +330,25 @@ def ec_run(old):
     if not cyc:
         log("ECMWF: nenhuma rodada completa encontrada")
         return None
-    if old and old.get("run") == f"{cyc:%Y%m%d%H}":
+    if old and old.get("run") == f"{cyc:%Y%m%d%H}" and not old.get("falta"):
         log("ECMWF: rodada", f"{cyc:%Y%m%d%H}", "já processada")
         return old
     out, acc = {}, {}
 
+    bases = [base] + [b for b in EC_BASES if b != base]
+
     def um(s):
+        err = None
         for k in range(3):
-            try:
-                return s, ec_fields(base, cyc, s)
-            except Exception as e:
-                err = e
-                time.sleep(10 * (k + 1))
+            for b in bases:
+                try:
+                    return s, ec_fields(b, cyc, s)
+                except Exception as e:
+                    err = e
+            time.sleep(10 * (k + 1))
         log("ECMWF", s, "erro", err)
         return s, None
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:
         for s, r in ex.map(um, steps):
             if r:
                 out[s] = r[0]
@@ -371,9 +377,23 @@ def ec_run(old):
         with ThreadPoolExecutor(7) as ex:
             for h in ex.map(ciclo, [cyc - dt.timedelta(hours=12 * k) for k in range(1, 15)]):
                 hist.update(h)
+    falta = [s for s in steps if s not in out]
+    if falta and old:
+        prev = {t: {k: [None if x is None else x / SC[k] for x in arr[i]] for k, arr in old["v"].items() if arr[i] is not None}
+                for i, t in enumerate(old["t"]) if t >= ts(cyc)}
+        tapou = 0
+        for s in falta:
+            t = ts(cyc + dt.timedelta(hours=s))
+            if t not in res and t in prev:
+                res[t] = prev[t]
+                tapou += 1
+        log("ECMWF:", len(falta), "horários falharam;", tapou, "preenchidos com o arquivo anterior; tenta de novo na próxima execução")
     hist.update(res)
     log("ECMWF: rodada", f"{cyc:%Y%m%d%H}", len(res), "horários +", len(hist) - len(res), "do passado")
-    return pack(f"{cyc:%Y%m%d%H}", hist)
+    pk = pack(f"{cyc:%Y%m%d%H}", hist)
+    if falta:
+        pk["falta"] = len(falta)
+    return pk
 
 
 # ---------------- Ondas (GFS-Wave / WaveWatch III) ----------------
