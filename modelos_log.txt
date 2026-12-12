@@ -1,0 +1,11 @@
+2026-12-12T02:00:00+00:00
+GFS: rodada 2026121118 137 horários + 77 do passado
+ECMWF: rodada 2026121112 53 horários + 34 do passado
+Ondas: rodada 2026121118 57 horários + 61 do passado
+Vento amplo: 58 horários, 945 pontos
+Copernicus: água e correntes 241 horários, 257 pontos de mar
+Região sc ok (água/correntes de 12/12 02:49)
+Copernicus: água e correntes 241 horários, 44 pontos de mar
+Região pr ok (água/correntes de 12/12 02:50)
+Copernicus: água e correntes 241 horários, 238 pontos de mar
+Região sp ok (água/correntes de 12/12 02:50)

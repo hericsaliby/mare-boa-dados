@@ -1,0 +1,396 @@
+{
+  "cols": [
+   {"id":"","label":"Topping","pattern":"","type":"string"},
+   {"id":"","label":"Mare Obser. (MO)","pattern":"","type":"number"},
+		{"id":"","label":"Mare Astron (MA)","pattern":"","type":"number"},
+		{"id":"","label":"Mare Residual (MA-MO)","pattern":"","type":"number"},
+		{"id":"","label":"Previsao MohidSC","pattern":"","type":"number"},
+		{"id":"","label":"Mare Residual Prevista","pattern":"","type":"number"},
+		{"id":"","label":"NMM","pattern":"","type":"number"}
+   ],
+  "rows": [
+ {"c":[{"v":"11/12 00:00","f":null},{"v":"   55.20","f":null},{"v":"   33.00","f":null},{"v":"   22.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 00:15","f":null},{"v":"   58.70","f":null},{"v":"   38.00","f":null},{"v":"   20.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 00:30","f":null},{"v":"   66.80","f":null},{"v":"   42.00","f":null},{"v":"   24.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 00:45","f":null},{"v":"   65.00","f":null},{"v":"   45.00","f":null},{"v":"   20.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 01:00","f":null},{"v":"   72.10","f":null},{"v":"   48.00","f":null},{"v":"   24.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 01:15","f":null},{"v":"   70.10","f":null},{"v":"   50.00","f":null},{"v":"   20.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 01:30","f":null},{"v":"   73.00","f":null},{"v":"   52.00","f":null},{"v":"   21.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 01:45","f":null},{"v":"   77.40","f":null},{"v":"   53.00","f":null},{"v":"   24.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 02:00","f":null},{"v":"   74.90","f":null},{"v":"   54.00","f":null},{"v":"   20.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 02:15","f":null},{"v":"   70.70","f":null},{"v":"   54.00","f":null},{"v":"   16.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 02:30","f":null},{"v":"   69.30","f":null},{"v":"   55.00","f":null},{"v":"   14.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 02:45","f":null},{"v":"   71.50","f":null},{"v":"   55.00","f":null},{"v":"   16.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 03:00","f":null},{"v":"   78.70","f":null},{"v":"   55.00","f":null},{"v":"   23.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 03:15","f":null},{"v":"   83.00","f":null},{"v":"   55.00","f":null},{"v":"   28.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 03:30","f":null},{"v":"   83.40","f":null},{"v":"   55.00","f":null},{"v":"   28.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 03:45","f":null},{"v":"   78.90","f":null},{"v":"   54.00","f":null},{"v":"   24.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 04:00","f":null},{"v":"   83.40","f":null},{"v":"   54.00","f":null},{"v":"   29.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 04:15","f":null},{"v":"   81.60","f":null},{"v":"   53.00","f":null},{"v":"   28.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 04:30","f":null},{"v":"   76.40","f":null},{"v":"   52.00","f":null},{"v":"   24.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 04:45","f":null},{"v":"   83.20","f":null},{"v":"   51.00","f":null},{"v":"   32.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 05:00","f":null},{"v":"   87.70","f":null},{"v":"   50.00","f":null},{"v":"   37.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 05:15","f":null},{"v":"   74.20","f":null},{"v":"   49.00","f":null},{"v":"   25.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 05:30","f":null},{"v":"   77.60","f":null},{"v":"   47.00","f":null},{"v":"   30.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 05:45","f":null},{"v":"   77.80","f":null},{"v":"   46.00","f":null},{"v":"   31.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 06:00","f":null},{"v":"   74.40","f":null},{"v":"   45.00","f":null},{"v":"   29.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 06:15","f":null},{"v":"   69.30","f":null},{"v":"   44.00","f":null},{"v":"   25.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 06:30","f":null},{"v":"   70.30","f":null},{"v":"   43.00","f":null},{"v":"   27.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 06:45","f":null},{"v":"   66.00","f":null},{"v":"   42.00","f":null},{"v":"   24.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 07:00","f":null},{"v":"   71.60","f":null},{"v":"   42.00","f":null},{"v":"   29.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 07:15","f":null},{"v":"   77.20","f":null},{"v":"   42.00","f":null},{"v":"   35.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 07:30","f":null},{"v":"   81.40","f":null},{"v":"   42.00","f":null},{"v":"   39.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 07:45","f":null},{"v":"   74.70","f":null},{"v":"   42.00","f":null},{"v":"   32.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 08:00","f":null},{"v":"   79.60","f":null},{"v":"   42.00","f":null},{"v":"   37.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 08:15","f":null},{"v":"   75.50","f":null},{"v":"   42.00","f":null},{"v":"   33.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 08:30","f":null},{"v":"   78.10","f":null},{"v":"   42.00","f":null},{"v":"   36.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 08:45","f":null},{"v":"   78.30","f":null},{"v":"   41.00","f":null},{"v":"   37.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 09:00","f":null},{"v":"   73.10","f":null},{"v":"   40.00","f":null},{"v":"   33.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 09:15","f":null},{"v":"   76.00","f":null},{"v":"   39.00","f":null},{"v":"   37.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 09:30","f":null},{"v":"   78.20","f":null},{"v":"   38.00","f":null},{"v":"   40.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 09:45","f":null},{"v":"   74.10","f":null},{"v":"   37.00","f":null},{"v":"   37.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 10:00","f":null},{"v":"   71.80","f":null},{"v":"   36.00","f":null},{"v":"   35.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 10:15","f":null},{"v":"   72.20","f":null},{"v":"   36.00","f":null},{"v":"   36.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 10:30","f":null},{"v":"   85.00","f":null},{"v":"   35.00","f":null},{"v":"   50.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 10:45","f":null},{"v":"   76.20","f":null},{"v":"   35.00","f":null},{"v":"   41.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 11:00","f":null},{"v":"   73.80","f":null},{"v":"   36.00","f":null},{"v":"   37.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 11:15","f":null},{"v":"   75.50","f":null},{"v":"   37.00","f":null},{"v":"   38.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 11:30","f":null},{"v":"   78.30","f":null},{"v":"   38.00","f":null},{"v":"   40.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 11:45","f":null},{"v":"   82.30","f":null},{"v":"   40.00","f":null},{"v":"   42.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 12:00","f":null},{"v":"   87.30","f":null},{"v":"   43.00","f":null},{"v":"   44.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 12:15","f":null},{"v":"   85.20","f":null},{"v":"   45.00","f":null},{"v":"   40.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 12:30","f":null},{"v":"   91.40","f":null},{"v":"   48.00","f":null},{"v":"   43.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 12:45","f":null},{"v":"   96.20","f":null},{"v":"   50.00","f":null},{"v":"   46.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 13:00","f":null},{"v":"   94.20","f":null},{"v":"   52.00","f":null},{"v":"   42.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 13:15","f":null},{"v":"  111.50","f":null},{"v":"   53.00","f":null},{"v":"   58.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 13:30","f":null},{"v":"  104.60","f":null},{"v":"   54.00","f":null},{"v":"   50.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 13:45","f":null},{"v":"  109.20","f":null},{"v":"   54.00","f":null},{"v":"   55.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 14:00","f":null},{"v":"  106.40","f":null},{"v":"   54.00","f":null},{"v":"   52.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 14:15","f":null},{"v":"  107.50","f":null},{"v":"   53.00","f":null},{"v":"   54.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 14:30","f":null},{"v":"  101.50","f":null},{"v":"   51.00","f":null},{"v":"   50.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 14:45","f":null},{"v":"  103.00","f":null},{"v":"   49.00","f":null},{"v":"   54.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 15:00","f":null},{"v":"  108.80","f":null},{"v":"   47.00","f":null},{"v":"   61.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 15:15","f":null},{"v":"  103.30","f":null},{"v":"   44.00","f":null},{"v":"   59.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 15:30","f":null},{"v":"   92.20","f":null},{"v":"   42.00","f":null},{"v":"   50.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 15:45","f":null},{"v":"  102.20","f":null},{"v":"   39.00","f":null},{"v":"   63.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 16:00","f":null},{"v":"  102.20","f":null},{"v":"   37.00","f":null},{"v":"   65.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 16:15","f":null},{"v":"   70.90","f":null},{"v":"   35.00","f":null},{"v":"   35.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 16:30","f":null},{"v":"   91.50","f":null},{"v":"   33.00","f":null},{"v":"   58.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 16:45","f":null},{"v":"   76.90","f":null},{"v":"   31.00","f":null},{"v":"   45.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 17:00","f":null},{"v":"   86.60","f":null},{"v":"   29.00","f":null},{"v":"   57.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 17:15","f":null},{"v":"   82.50","f":null},{"v":"   27.00","f":null},{"v":"   55.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 17:30","f":null},{"v":"   77.30","f":null},{"v":"   26.00","f":null},{"v":"   51.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 17:45","f":null},{"v":"   85.40","f":null},{"v":"   24.00","f":null},{"v":"   61.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 18:00","f":null},{"v":"   86.80","f":null},{"v":"   22.00","f":null},{"v":"   64.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 18:15","f":null},{"v":"   78.00","f":null},{"v":"   20.00","f":null},{"v":"   58.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 18:30","f":null},{"v":"   59.90","f":null},{"v":"   18.00","f":null},{"v":"   41.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 18:45","f":null},{"v":"   81.20","f":null},{"v":"   16.00","f":null},{"v":"   65.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 19:00","f":null},{"v":"   73.50","f":null},{"v":"   14.00","f":null},{"v":"   59.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 19:15","f":null},{"v":"   92.80","f":null},{"v":"   12.00","f":null},{"v":"   80.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 19:30","f":null},{"v":"   95.60","f":null},{"v":"   10.00","f":null},{"v":"   85.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 19:45","f":null},{"v":"   75.30","f":null},{"v":"    8.00","f":null},{"v":"   67.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 20:00","f":null},{"v":"   70.20","f":null},{"v":"    6.00","f":null},{"v":"   64.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 20:15","f":null},{"v":"   69.10","f":null},{"v":"    4.00","f":null},{"v":"   65.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 20:30","f":null},{"v":"   58.20","f":null},{"v":"    2.00","f":null},{"v":"   56.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 20:45","f":null},{"v":"   60.10","f":null},{"v":"    1.00","f":null},{"v":"   59.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 21:00","f":null},{"v":"   63.70","f":null},{"v":"   -1.00","f":null},{"v":"   64.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 21:15","f":null},{"v":"   70.50","f":null},{"v":"   -2.00","f":null},{"v":"   72.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 21:30","f":null},{"v":"   54.50","f":null},{"v":"   -3.00","f":null},{"v":"   57.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 21:45","f":null},{"v":"   64.70","f":null},{"v":"   -3.00","f":null},{"v":"   67.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 22:00","f":null},{"v":"   61.50","f":null},{"v":"   -3.00","f":null},{"v":"   64.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 22:15","f":null},{"v":"   62.40","f":null},{"v":"   -2.00","f":null},{"v":"   64.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 22:30","f":null},{"v":"   66.20","f":null},{"v":"   -1.00","f":null},{"v":"   67.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 22:45","f":null},{"v":"   75.30","f":null},{"v":"    1.00","f":null},{"v":"   74.30","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 23:00","f":null},{"v":"   78.40","f":null},{"v":"    4.00","f":null},{"v":"   74.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 23:15","f":null},{"v":"   84.40","f":null},{"v":"    7.00","f":null},{"v":"   77.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 23:30","f":null},{"v":"   90.90","f":null},{"v":"   11.00","f":null},{"v":"   79.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"11/12 23:45","f":null},{"v":"   82.60","f":null},{"v":"   15.00","f":null},{"v":"   67.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 00:00","f":null},{"v":"   93.40","f":null},{"v":"   20.00","f":null},{"v":"   73.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 00:15","f":null},{"v":"   98.20","f":null},{"v":"   24.00","f":null},{"v":"   74.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 00:30","f":null},{"v":"  106.50","f":null},{"v":"   29.00","f":null},{"v":"   77.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 00:45","f":null},{"v":"  115.60","f":null},{"v":"   33.00","f":null},{"v":"   82.60","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 01:00","f":null},{"v":"  108.90","f":null},{"v":"   38.00","f":null},{"v":"   70.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 01:15","f":null},{"v":"  112.80","f":null},{"v":"   41.00","f":null},{"v":"   71.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 01:30","f":null},{"v":"  102.80","f":null},{"v":"   44.00","f":null},{"v":"   58.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 01:45","f":null},{"v":"  102.20","f":null},{"v":"   47.00","f":null},{"v":"   55.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 02:00","f":null},{"v":"  124.50","f":null},{"v":"   49.00","f":null},{"v":"   75.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 02:15","f":null},{"v":"  111.40","f":null},{"v":"   50.00","f":null},{"v":"   61.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 02:30","f":null},{"v":"  121.90","f":null},{"v":"   51.00","f":null},{"v":"   70.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 02:45","f":null},{"v":"  121.80","f":null},{"v":"   52.00","f":null},{"v":"   69.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 03:00","f":null},{"v":"  132.20","f":null},{"v":"   52.00","f":null},{"v":"   80.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 03:15","f":null},{"v":"  115.50","f":null},{"v":"   53.00","f":null},{"v":"   62.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 03:30","f":null},{"v":"  116.90","f":null},{"v":"   53.00","f":null},{"v":"   63.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 03:45","f":null},{"v":"  117.20","f":null},{"v":"   52.00","f":null},{"v":"   65.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 04:00","f":null},{"v":"  124.70","f":null},{"v":"   52.00","f":null},{"v":"   72.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 04:15","f":null},{"v":"  121.10","f":null},{"v":"   52.00","f":null},{"v":"   69.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 04:30","f":null},{"v":"  112.90","f":null},{"v":"   51.00","f":null},{"v":"   61.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 04:45","f":null},{"v":"  121.40","f":null},{"v":"   50.00","f":null},{"v":"   71.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 05:00","f":null},{"v":"  122.10","f":null},{"v":"   49.00","f":null},{"v":"   73.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 05:15","f":null},{"v":"  113.80","f":null},{"v":"   48.00","f":null},{"v":"   65.80","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 05:30","f":null},{"v":"  112.00","f":null},{"v":"   47.00","f":null},{"v":"   65.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 05:45","f":null},{"v":"  114.20","f":null},{"v":"   46.00","f":null},{"v":"   68.20","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 06:00","f":null},{"v":"  107.90","f":null},{"v":"   46.00","f":null},{"v":"   61.90","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 06:15","f":null},{"v":"  112.40","f":null},{"v":"   45.00","f":null},{"v":"   67.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 06:30","f":null},{"v":"  115.50","f":null},{"v":"   44.00","f":null},{"v":"   71.50","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 06:45","f":null},{"v":"   95.10","f":null},{"v":"   44.00","f":null},{"v":"   51.10","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 07:00","f":null},{"v":"  103.00","f":null},{"v":"   43.00","f":null},{"v":"   60.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 07:15","f":null},{"v":"  103.40","f":null},{"v":"   43.00","f":null},{"v":"   60.40","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 07:30","f":null},{"v":"   82.70","f":null},{"v":"   43.00","f":null},{"v":"   39.70","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 07:45","f":null},{"v":"   89.00","f":null},{"v":"   43.00","f":null},{"v":"   46.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 08:00","f":null},{"v":"   96.90","f":null},{"v":"   43.00","f":null},{"v":"   53.90","f":null},{"v":"   73.00","f":null},{"v":"30","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 08:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   72.00","f":null},{"v":"29","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 08:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   71.00","f":null},{"v":"28","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 08:45","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   71.00","f":null},{"v":"28","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 09:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   70.00","f":null},{"v":"27","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 09:15","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   69.00","f":null},{"v":"27","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 09:30","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   68.00","f":null},{"v":"27","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 09:45","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   66.00","f":null},{"v":"25","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 10:00","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   65.00","f":null},{"v":"25","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 10:15","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"null","f":null},{"v":"   64.00","f":null},{"v":"25","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 10:30","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"null","f":null},{"v":"   63.00","f":null},{"v":"25","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 10:45","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"null","f":null},{"v":"   62.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 11:00","f":null},{"v":"null","f":null},{"v":"   37.00","f":null},{"v":"null","f":null},{"v":"   61.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 11:15","f":null},{"v":"null","f":null},{"v":"   37.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 11:30","f":null},{"v":"null","f":null},{"v":"   37.00","f":null},{"v":"null","f":null},{"v":"   61.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 11:45","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"null","f":null},{"v":"   62.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 12:00","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   63.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 12:15","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   64.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 12:30","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"null","f":null},{"v":"   67.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 12:45","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"null","f":null},{"v":"   70.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 13:00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   71.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 13:15","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"null","f":null},{"v":"   74.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 13:30","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"null","f":null},{"v":"   76.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 13:45","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"null","f":null},{"v":"   77.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 14:00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"null","f":null},{"v":"   78.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 14:15","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"null","f":null},{"v":"   78.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 14:30","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"null","f":null},{"v":"   77.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 14:45","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"null","f":null},{"v":"   76.00","f":null},{"v":"24","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 15:00","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"null","f":null},{"v":"   74.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 15:15","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   72.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 15:30","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"null","f":null},{"v":"   70.00","f":null},{"v":"23","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 15:45","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   67.00","f":null},{"v":"22","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 16:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   64.00","f":null},{"v":"21","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 16:15","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   62.00","f":null},{"v":"22","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 16:30","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"null","f":null},{"v":"   59.00","f":null},{"v":"21","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 16:45","f":null},{"v":"null","f":null},{"v":"   36.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"20","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 17:00","f":null},{"v":"null","f":null},{"v":"   35.00","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"18","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 17:15","f":null},{"v":"null","f":null},{"v":"   33.00","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"18","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 17:30","f":null},{"v":"null","f":null},{"v":"   31.00","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"19","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 17:45","f":null},{"v":"null","f":null},{"v":"   29.00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"19","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 18:00","f":null},{"v":"null","f":null},{"v":"   27.00","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"18","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 18:15","f":null},{"v":"null","f":null},{"v":"   26.00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 18:30","f":null},{"v":"null","f":null},{"v":"   24.00","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 18:45","f":null},{"v":"null","f":null},{"v":"   22.00","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 19:00","f":null},{"v":"null","f":null},{"v":"   20.00","f":null},{"v":"null","f":null},{"v":"   36.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 19:15","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"null","f":null},{"v":"   34.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 19:30","f":null},{"v":"null","f":null},{"v":"   17.00","f":null},{"v":"null","f":null},{"v":"   32.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 19:45","f":null},{"v":"null","f":null},{"v":"   15.00","f":null},{"v":"null","f":null},{"v":"   30.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 20:00","f":null},{"v":"null","f":null},{"v":"   13.00","f":null},{"v":"null","f":null},{"v":"   28.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 20:15","f":null},{"v":"null","f":null},{"v":"   11.00","f":null},{"v":"null","f":null},{"v":"   26.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 20:30","f":null},{"v":"null","f":null},{"v":"   10.00","f":null},{"v":"null","f":null},{"v":"   25.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 20:45","f":null},{"v":"null","f":null},{"v":"    8.00","f":null},{"v":"null","f":null},{"v":"   24.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 21:00","f":null},{"v":"null","f":null},{"v":"    7.00","f":null},{"v":"null","f":null},{"v":"   22.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 21:15","f":null},{"v":"null","f":null},{"v":"    5.00","f":null},{"v":"null","f":null},{"v":"   21.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 21:30","f":null},{"v":"null","f":null},{"v":"    4.00","f":null},{"v":"null","f":null},{"v":"   20.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 21:45","f":null},{"v":"null","f":null},{"v":"    3.00","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 22:00","f":null},{"v":"null","f":null},{"v":"    2.00","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 22:15","f":null},{"v":"null","f":null},{"v":"    1.00","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 22:30","f":null},{"v":"null","f":null},{"v":"    1.00","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 22:45","f":null},{"v":"null","f":null},{"v":"    1.00","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 23:00","f":null},{"v":"null","f":null},{"v":"    1.00","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"18","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 23:15","f":null},{"v":"null","f":null},{"v":"    3.00","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 23:30","f":null},{"v":"null","f":null},{"v":"    4.00","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"12/12 23:45","f":null},{"v":"null","f":null},{"v":"    6.00","f":null},{"v":"null","f":null},{"v":"   21.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 00:00","f":null},{"v":"null","f":null},{"v":"    9.00","f":null},{"v":"null","f":null},{"v":"   23.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 00:15","f":null},{"v":"null","f":null},{"v":"   13.00","f":null},{"v":"null","f":null},{"v":"   25.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 00:30","f":null},{"v":"null","f":null},{"v":"   17.00","f":null},{"v":"null","f":null},{"v":"   28.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 00:45","f":null},{"v":"null","f":null},{"v":"   21.00","f":null},{"v":"null","f":null},{"v":"   31.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 01:00","f":null},{"v":"null","f":null},{"v":"   26.00","f":null},{"v":"null","f":null},{"v":"   34.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 01:15","f":null},{"v":"null","f":null},{"v":"   30.00","f":null},{"v":"null","f":null},{"v":"   37.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 01:30","f":null},{"v":"null","f":null},{"v":"   34.00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 01:45","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 02:00","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 02:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 02:30","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 02:45","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 03:00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 03:15","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   59.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 03:30","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 03:45","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 04:00","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 04:15","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 04:30","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 04:45","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   59.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 05:00","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 05:15","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 05:30","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 05:45","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 06:00","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 06:15","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 06:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 06:45","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 07:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 07:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 07:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 07:45","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 08:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 08:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 08:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 08:45","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 09:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 09:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 09:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 09:45","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 10:00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 10:15","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 10:30","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 10:45","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 11:00","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 11:15","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 11:30","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 11:45","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 12:00","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 12:15","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 12:30","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 12:45","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 13:00","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 13:15","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 13:30","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 13:45","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 14:00","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 14:15","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 14:30","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 14:45","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 15:00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 15:15","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"null","f":null},{"v":"   59.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 15:30","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 15:45","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 16:00","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 16:15","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 16:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 16:45","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 17:00","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 17:15","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 17:30","f":null},{"v":"null","f":null},{"v":"   36.00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 17:45","f":null},{"v":"null","f":null},{"v":"   34.00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 18:00","f":null},{"v":"null","f":null},{"v":"   33.00","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 18:15","f":null},{"v":"null","f":null},{"v":"   31.00","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 18:30","f":null},{"v":"null","f":null},{"v":"   29.00","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 18:45","f":null},{"v":"null","f":null},{"v":"   28.00","f":null},{"v":"null","f":null},{"v":"   36.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 19:00","f":null},{"v":"null","f":null},{"v":"   26.00","f":null},{"v":"null","f":null},{"v":"   34.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 19:15","f":null},{"v":"null","f":null},{"v":"   25.00","f":null},{"v":"null","f":null},{"v":"   31.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 19:30","f":null},{"v":"null","f":null},{"v":"   23.00","f":null},{"v":"null","f":null},{"v":"   29.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 19:45","f":null},{"v":"null","f":null},{"v":"   22.00","f":null},{"v":"null","f":null},{"v":"   27.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 20:00","f":null},{"v":"null","f":null},{"v":"   20.00","f":null},{"v":"null","f":null},{"v":"   26.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 20:15","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"null","f":null},{"v":"   24.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 20:30","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"null","f":null},{"v":"   22.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 20:45","f":null},{"v":"null","f":null},{"v":"   16.00","f":null},{"v":"null","f":null},{"v":"   20.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 21:00","f":null},{"v":"null","f":null},{"v":"   15.00","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"3","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 21:15","f":null},{"v":"null","f":null},{"v":"   14.00","f":null},{"v":"null","f":null},{"v":"   16.00","f":null},{"v":"2","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 21:30","f":null},{"v":"null","f":null},{"v":"   12.00","f":null},{"v":"null","f":null},{"v":"   15.00","f":null},{"v":"3","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 21:45","f":null},{"v":"null","f":null},{"v":"   11.00","f":null},{"v":"null","f":null},{"v":"   15.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 22:00","f":null},{"v":"null","f":null},{"v":"   10.00","f":null},{"v":"null","f":null},{"v":"   15.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 22:15","f":null},{"v":"null","f":null},{"v":"    8.00","f":null},{"v":"null","f":null},{"v":"   15.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 22:30","f":null},{"v":"null","f":null},{"v":"    7.00","f":null},{"v":"null","f":null},{"v":"   16.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 22:45","f":null},{"v":"null","f":null},{"v":"    6.00","f":null},{"v":"null","f":null},{"v":"   16.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 23:00","f":null},{"v":"null","f":null},{"v":"    5.00","f":null},{"v":"null","f":null},{"v":"   16.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 23:15","f":null},{"v":"null","f":null},{"v":"    5.00","f":null},{"v":"null","f":null},{"v":"   17.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 23:30","f":null},{"v":"null","f":null},{"v":"    4.00","f":null},{"v":"null","f":null},{"v":"   17.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"13/12 23:45","f":null},{"v":"null","f":null},{"v":"    5.00","f":null},{"v":"null","f":null},{"v":"   17.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 00:00","f":null},{"v":"null","f":null},{"v":"    6.00","f":null},{"v":"null","f":null},{"v":"   17.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 00:15","f":null},{"v":"null","f":null},{"v":"    7.00","f":null},{"v":"null","f":null},{"v":"   17.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 00:30","f":null},{"v":"null","f":null},{"v":"    9.00","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 00:45","f":null},{"v":"null","f":null},{"v":"   12.00","f":null},{"v":"null","f":null},{"v":"   21.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 01:00","f":null},{"v":"null","f":null},{"v":"   16.00","f":null},{"v":"null","f":null},{"v":"   23.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 01:15","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"null","f":null},{"v":"   26.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 01:30","f":null},{"v":"null","f":null},{"v":"   23.00","f":null},{"v":"null","f":null},{"v":"   29.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 01:45","f":null},{"v":"null","f":null},{"v":"   27.00","f":null},{"v":"null","f":null},{"v":"   32.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 02:00","f":null},{"v":"null","f":null},{"v":"   31.00","f":null},{"v":"null","f":null},{"v":"   35.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 02:15","f":null},{"v":"null","f":null},{"v":"   34.00","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"4","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 02:30","f":null},{"v":"null","f":null},{"v":"   37.00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 02:45","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"5","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 03:00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"6","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 03:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"7","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 03:30","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 03:45","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"8","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 04:00","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 04:15","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 04:30","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"9","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 04:45","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 05:00","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"10","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 05:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 05:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"11","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 05:45","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 06:00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 06:15","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 06:30","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 06:45","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 07:00","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 07:15","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 07:30","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 07:45","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 08:00","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 08:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 08:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 08:45","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 09:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 09:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 09:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 09:45","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 10:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 10:15","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 10:30","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 10:45","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"12","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 11:00","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 11:15","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 11:30","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 11:45","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 12:00","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   56.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 12:15","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 12:30","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 12:45","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 13:00","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 13:15","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 13:30","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 13:45","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"13","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 14:00","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 14:15","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"null","f":null},{"v":"   61.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 14:30","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   63.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 14:45","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   64.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 15:00","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"null","f":null},{"v":"   65.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 15:15","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"null","f":null},{"v":"   65.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 15:30","f":null},{"v":"null","f":null},{"v":"   50.00","f":null},{"v":"null","f":null},{"v":"   66.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 15:45","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"null","f":null},{"v":"   66.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 16:00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"null","f":null},{"v":"   65.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 16:15","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"null","f":null},{"v":"   64.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 16:30","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"null","f":null},{"v":"   62.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 16:45","f":null},{"v":"null","f":null},{"v":"   45.00","f":null},{"v":"null","f":null},{"v":"   60.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 17:00","f":null},{"v":"null","f":null},{"v":"   43.00","f":null},{"v":"null","f":null},{"v":"   58.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 17:15","f":null},{"v":"null","f":null},{"v":"   42.00","f":null},{"v":"null","f":null},{"v":"   57.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 17:30","f":null},{"v":"null","f":null},{"v":"   40.00","f":null},{"v":"null","f":null},{"v":"   55.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 17:45","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"null","f":null},{"v":"   54.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 18:00","f":null},{"v":"null","f":null},{"v":"   37.00","f":null},{"v":"null","f":null},{"v":"   53.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 18:15","f":null},{"v":"null","f":null},{"v":"   35.00","f":null},{"v":"null","f":null},{"v":"   52.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 18:30","f":null},{"v":"null","f":null},{"v":"   34.00","f":null},{"v":"null","f":null},{"v":"   51.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 18:45","f":null},{"v":"null","f":null},{"v":"   33.00","f":null},{"v":"null","f":null},{"v":"   49.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 19:00","f":null},{"v":"null","f":null},{"v":"   31.00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"17","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 19:15","f":null},{"v":"null","f":null},{"v":"   30.00","f":null},{"v":"null","f":null},{"v":"   48.00","f":null},{"v":"18","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 19:30","f":null},{"v":"null","f":null},{"v":"   29.00","f":null},{"v":"null","f":null},{"v":"   47.00","f":null},{"v":"18","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 19:45","f":null},{"v":"null","f":null},{"v":"   27.00","f":null},{"v":"null","f":null},{"v":"   46.00","f":null},{"v":"19","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 20:00","f":null},{"v":"null","f":null},{"v":"   26.00","f":null},{"v":"null","f":null},{"v":"   44.00","f":null},{"v":"18","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 20:15","f":null},{"v":"null","f":null},{"v":"   25.00","f":null},{"v":"null","f":null},{"v":"   41.00","f":null},{"v":"16","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 20:30","f":null},{"v":"null","f":null},{"v":"   24.00","f":null},{"v":"null","f":null},{"v":"   39.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 20:45","f":null},{"v":"null","f":null},{"v":"   24.00","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"14","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 21:00","f":null},{"v":"null","f":null},{"v":"   23.00","f":null},{"v":"null","f":null},{"v":"   38.00","f":null},{"v":"15","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 21:15","f":null},{"v":"null","f":null},{"v":"   22.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 21:30","f":null},{"v":"null","f":null},{"v":"   21.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 21:45","f":null},{"v":"null","f":null},{"v":"   20.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 22:00","f":null},{"v":"null","f":null},{"v":"   19.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 22:15","f":null},{"v":"null","f":null},{"v":"   18.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 22:30","f":null},{"v":"null","f":null},{"v":"   16.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 22:45","f":null},{"v":"null","f":null},{"v":"   15.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 23:00","f":null},{"v":"null","f":null},{"v":"   13.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 23:15","f":null},{"v":"null","f":null},{"v":"   11.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 23:30","f":null},{"v":"null","f":null},{"v":"   10.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+,{"c":[{"v":"14/12 23:45","f":null},{"v":"null","f":null},{"v":"    9.00","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"null","f":null},{"v":"55.5","f":null}]}
+]}
