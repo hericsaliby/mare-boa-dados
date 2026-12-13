@@ -41,6 +41,10 @@ SC = {"u": 10, "v": 10, "g": 10, "p": 10, "t": 10, "r": 100, "c": 1, "h": 1, "hs
 UA = {"User-Agent": "mare-boa-bot (github.com/hericsaliby/mare-boa-dados)"}
 NOW = dt.datetime.now(dt.timezone.utc).replace(minute=0, second=0, microsecond=0)
 KEEP = NOW - dt.timedelta(days=8)
+# Previsão de 15 dias (dono, 13/12/2026): GFS e ondas até 384 h (de hora em hora até 120, de 3 em 3 até 240, de 6 em 6 depois);
+# ECMWF até 240 h. Os dias 8 a 15 vão para modelos_<reg>_longo.json, que o app baixa depois da primeira tela.
+PASSOS_LONGO = list(range(0, 121)) + list(range(123, 241, 3)) + list(range(246, 385, 6))
+CORTE_LONGO_S = 7.25 * 86400   # o arquivo principal fica como era (7 dias à frente); o resto vai para o _longo
 LOG = []
 
 
@@ -253,14 +257,14 @@ def vento_amplo(run, old):
 
 def gfs_run(old):
     cyc = next((c for c in cycle_list((0, 6, 12, 18), 6)
-                if exists(f"https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.{c:%Y%m%d}/{c:%H}/atmos/gfs.t{c:%H}z.pgrb2.0p25.f168")), None)
+                if exists(f"https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.{c:%Y%m%d}/{c:%H}/atmos/gfs.t{c:%H}z.pgrb2.0p25.f384")), None)
     if not cyc:
         log("GFS: nenhuma rodada completa encontrada")
         return None
     if old and old.get("run") == f"{cyc:%Y%m%d%H}":
         log("GFS: rodada", f"{cyc:%Y%m%d%H}", "já processada")
         return old
-    steps = list(range(0, 121)) + list(range(123, 169, 3))
+    steps = PASSOS_LONGO
     T, acc = {}, {}
     for f in steps:
         try:
@@ -318,11 +322,11 @@ def ec_fields(base, c, step):
 
 
 def ec_run(old):
-    steps = list(range(0, 145, 3)) + list(range(150, 169, 6))
+    steps = list(range(0, 145, 3)) + list(range(150, 241, 6))
     base, cyc = None, None
     for c in cycle_list((0, 12), 8):
         for b in EC_BASES:
-            if exists(ec_file(b, c, 168) + ".index"):
+            if exists(ec_file(b, c, 240) + ".index"):
                 base, cyc = b, c
                 break
         if cyc:
@@ -420,7 +424,7 @@ def wave_fields(c, f):
 
 def wave_run(old):
     cyc = next((c for c in cycle_list((0, 6, 12, 18), 6)
-                if exists(f"https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.{c:%Y%m%d}/{c:%H}/wave/gridded/gfswave.t{c:%H}z.global.0p25.f168.grib2")), None)
+                if exists(f"https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.{c:%Y%m%d}/{c:%H}/wave/gridded/gfswave.t{c:%H}z.global.0p25.f384.grib2")), None)
     if not cyc:
         log("Ondas: nenhuma rodada completa encontrada")
         return None
@@ -428,7 +432,7 @@ def wave_run(old):
         log("Ondas: rodada", f"{cyc:%Y%m%d%H}", "já processada")
         return old
     out = {}
-    for f in range(0, 169, 3):
+    for f in [x for x in PASSOS_LONGO if x % 3 == 0]:
         try:
             out[ts(cyc + dt.timedelta(hours=f))] = wave_fields(cyc, f)
         except Exception as e:
@@ -616,6 +620,24 @@ def enxuga_modelos(out):
     return out
 
 
+def separa_longo(out):
+    """Divide em dois arquivos com o mesmo formato: até NOW + 7,25 dias (o de sempre, baixado na abertura) e o que vem
+    depois (dias 8 a 15). Versões antigas do app só leem o principal e continuam iguais."""
+    corte = NOW.timestamp() + CORTE_LONGO_S
+    pr = {k: v for k, v in out.items() if k not in ("gfs", "ecmwf", "ondas")}
+    lg = dict(pr)
+    for k in ("gfs", "ecmwf", "ondas"):
+        sec = out.get(k)
+        if not sec or not sec.get("t"):
+            continue
+        for dst, ok in ((pr, lambda t: t <= corte), (lg, lambda t: t > corte)):
+            idx = [i for i, t in enumerate(sec["t"]) if ok(t)]
+            if idx:
+                dst[k] = {"run": sec["run"], "t": [sec["t"][i] for i in idx],
+                          "v": {var: [arr[i] for i in idx] for var, arr in sec["v"].items()}}
+    return pr, lg
+
+
 def enxuga_mar(mar):
     """Direção da corrente de 5 em 5 graus (a tela mostra 8 direções) e velocidade de 0,02 em 0,02 km/h."""
     q = {"cd": 5, "cv": 0.02}
@@ -667,8 +689,11 @@ def main():
         for k in ("gfs", "ecmwf", "ondas"):
             if k in res:
                 out["grid"], out[k] = recorte(res[k], r)
+        principal, longo = separa_longo(enxuga_modelos(out))
         with open(os.path.join(D, f"modelos_{nome}.json"), "w") as f:
-            json.dump(enxuga_modelos(out), f, separators=(",", ":"))
+            json.dump(principal, f, separators=(",", ":"))
+        with open(os.path.join(D, f"modelos_{nome}_longo.json"), "w") as f:
+            json.dump(longo, f, separators=(",", ":"))
         mar = mar_run(load(f"mar_{nome}.json"), r["mar"])
         if mar:
             with open(os.path.join(D, f"mar_{nome}.json"), "w") as f:
