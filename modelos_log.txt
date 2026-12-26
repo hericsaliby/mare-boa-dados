@@ -1,0 +1,7 @@
+2026-12-26T22:00:00+00:00
+GFS: rodada 2026122612 já processada
+ECMWF: rodada 2026122612 65 horários + 60 do passado
+Ondas: rodada 2026122612 já processada
+Região sc ok (água/correntes de 26/12 10:38)
+Região pr ok (água/correntes de 26/12 10:38)
+Região sp ok (água/correntes de 26/12 10:38)
