@@ -1,0 +1,8 @@
+2027-01-02T06:00:00+00:00
+GFS: rodada 2027010200 185 horários + 78 do passado
+ECMWF: rodada 2027010112 já processada
+Ondas: rodada 2027010200 105 horários + 62 do passado
+Vento amplo: 58 horários, 945 pontos
+Região sc ok (água/correntes de 01/01 17:48)
+Região pr ok (água/correntes de 01/01 17:49)
+Região sp ok (água/correntes de 01/01 17:49)
